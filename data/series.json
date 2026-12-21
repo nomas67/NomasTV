@@ -1,159 +1,44 @@
 [
   {
+    "id": "series-1797890779854",
+    "title": "تحت الارض",
+    "episodes": []
+  },
+  {
     "id": "series-1797890214383",
     "title": "تحت الارض",
-    "englishTitle": "",
-    "synopsis": "بعد أن أخذ ثأر عائلته بيده، يدخل شاب السجن ليجد نفسه غارقاً في عالم الجريمة المنظمة، محاطاً بأخطر العصابات في تركيا. ثلاث سنوات تمر خلف القضبان، ليخرج بعدها ويكتشف أن الحرية الحقيقية ليست في الخروج من السجن، بل في مواجهة حبه المستحيل: المرأة التي لم تغادر قلبه يوماً باتت الآن في أحضان أقرب شخص له. في \"تحت الأرض\"، يتشابك الحب والخيانة والولاء في قصة تكشف كيف يضع القدر الإنسان أمام أصعب الاختبارات، وكيف ينبض القلب بالأمل حتى في أحلك الأماكن",
-    "category": "turkish",
-    "genres": [
-      "دراما",
-      "إثارة",
-      "أكشن",
-      "غموض",
-      "جريمة"
-    ],
-    "releaseYear": 2026,
-    "status": "ongoing",
-    "quality": "1080p FHD",
-    "ageRating": "16+",
-    "posterUrl": "https://krmizi.onl/wp-content/uploads/2025/12/Yeralti-genis-1.jpg",
-    "bannerUrl": "/src/assets/images/poster_historical_drama_1797885982623.jpg",
-    "trailerUrl": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/yeralt%C4%B125.m3u8",
-    "rating": 8.5,
-    "country": "مصر",
-    "language": "العربية",
-    "director": "",
-    "cast": [],
-    "createdAt": "2026-12-21T21:56:54.383Z",
-    "updatedAt": "2026-12-21T22:01:53.875Z",
-    "seasons": [
+    "episodes": [
       {
-        "id": "season-1-1797890214383",
-        "seasonNumber": 1,
-        "title": "الموسم الأول",
-        "episodesCount": 1,
-        "episodes": [
-          {
-            "id": "ep-1797890409671",
-            "episodeNumber": 2,
-            "title": "الحلقة 2",
-            "duration": "45 دقيقة",
-            "servers": [
-              {
-                "id": "srv-1797890417436",
-                "name": "سيرفر سريع",
-                "url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/yeralt%C4%B125.m3u8",
-                "quality": "1080p FHD",
-                "isWorking": true,
-                "type": "direct"
-              }
-            ],
-            "downloads": []
-          }
-        ]
+        "episodeNumber": 2,
+        "videoUrl": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/yeralt%C4%B125.m3u8",
+        "subtitleUrl": ""
+      },
+      {
+        "episodeNumber": 2,
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "subtitleUrl": ""
       }
     ]
   },
   {
     "id": "series-1797889005024",
     "title": "أيام مشمسة",
-    "englishTitle": "",
-    "synopsis": "من مرتفعات جبال طوروس إلى شوارع إسطنبول، تبدأ جونيش، الفتاة الطموحة التي نشأت بين قبائل اليوروك الرحّل، رحلة جديدة في حياتها بعد تفوقها في امتحان القبول الجامعي وحصولها على المركز الأول على مستوى تركيا. وفي خضم سعيها لتحقيق أحلامها، تلتقي بكآن، شاب يعيش حياة مرفهة، لكنه يخفي وراء لا مبالاته جراحًا عميقة وفراغًا داخليًا. ورغم الاختلاف الكبير بين عالميهما، يجمعهما القدر في قصة حب تتحدى الفوارق الاجتماعية وتقلب حياتهما رأسًا على عقب.",
-    "category": "turkish",
-    "genres": [
-      "دراما"
-    ],
-    "releaseYear": 2026,
-    "status": "ongoing",
-    "quality": "1080p FHD",
-    "ageRating": "16+",
-    "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/12/Gunesli-Gunler-uzun.jpg",
-    "bannerUrl": "/src/assets/images/poster_historical_drama_1797885982623.jpg",
-    "trailerUrl": "https://trkarb-vip1-lil.artrk.online/hls2/01/00001/c2oz0xvxebi9_,l,n,h,.urlset/master.m3u8?t=uzPnBBfAMILQm0bHX70lhk8VgFulLc_WbtWFWlkgWJM&s=1797888987&e=43200&v=60552474&i=0.0&sp=0",
-    "rating": 8.5,
-    "country": "مصر",
-    "language": "التركية",
-    "director": "",
-    "cast": [],
-    "createdAt": "2026-12-21T21:36:45.024Z",
-    "updatedAt": "2026-12-21T21:36:45.024Z",
-    "seasons": [
+    "episodes": [
       {
-        "id": "season-1-1797889005024",
-        "seasonNumber": 1,
-        "title": "الموسم الأول",
-        "episodesCount": 1,
-        "episodes": [
-          {
-            "id": "ep-1-1797889005024",
-            "episodeNumber": 1,
-            "title": "الحلقة 1",
-            "duration": "45 دقيقة",
-            "servers": [
-              {
-                "id": "srv-1797889005024",
-                "name": "سيرفر VIP السريع",
-                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-                "quality": "1080p FHD",
-                "isWorking": true,
-                "type": "direct"
-              }
-            ],
-            "downloads": []
-          }
-        ]
+        "episodeNumber": 1,
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "subtitleUrl": ""
       }
     ]
   },
   {
     "id": "series-1797887045708",
     "title": "هذا البحر سيفيض",
-    "englishTitle": "",
-    "synopsis": "في أعماق البحر الأسود وبين جباله الشامخة، تدور أحداث درامية مشحونة بالصراع بين عائلتين متعاديتين تتوارثان الحقد والثأر عبر الأجيال. تجمع بين الشخصيتين الرئيسيتين علاقة معقدة من الحب العاصف الممزوج بالكراهية الموروثة، حيث تبرز المعضلات العاطفية العميقة للشخصيات الواقعة في خضم الصراعات العائلية. وسط الطبيعة القاسية والأجواء العاصفة، تتشابك ثلاثة محاور رئيسية: الحب المستحيل، الكراهية العميقة، ومحاولات البقاء والصمود. تأخذ الأحداث المتفرج في رحلة عاطفية مكثفة تختبر حدود المشاعر الإنسانية بين قسوة الجبال وهيجان الأمواج",
-    "category": "turkish",
-    "genres": [
-      "دراما",
-      "عائلي"
-    ],
-    "releaseYear": 2026,
-    "status": "ongoing",
-    "quality": "1080p FHD",
-    "ageRating": "16+",
-    "posterUrl": "https://krmizi.onl/wp-content/uploads/2025/11/Deniz-S02-uzun.jpg",
-    "bannerUrl": "/src/assets/images/poster_historical_drama_1797885982623.jpg",
-    "trailerUrl": "",
-    "rating": 8.5,
-    "country": "تركيا",
-    "language": "التركية",
-    "director": "",
-    "cast": [],
-    "createdAt": "2026-12-21T21:04:05.708Z",
-    "updatedAt": "2026-12-21T21:04:05.709Z",
-    "seasons": [
+    "episodes": [
       {
-        "id": "season-1-1797887045709",
-        "seasonNumber": 1,
-        "title": "الموسم الأول",
-        "episodesCount": 1,
-        "episodes": [
-          {
-            "id": "ep-1-1797887045709",
-            "episodeNumber": 1,
-            "title": "الحلقة 1",
-            "duration": "45 دقيقة",
-            "servers": [
-              {
-                "id": "srv-1797887045709",
-                "name": "سيرفر VIP السريع",
-                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-                "quality": "1080p FHD",
-                "isWorking": true,
-                "type": "direct"
-              }
-            ],
-            "downloads": []
-          }
-        ]
+        "episodeNumber": 1,
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "subtitleUrl": ""
       }
     ]
   }
