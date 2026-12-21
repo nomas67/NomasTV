@@ -25,31 +25,14 @@
     "director": "",
     "cast": [],
     "createdAt": "2026-12-21T21:56:54.383Z",
-    "updatedAt": "2026-12-21T22:00:09.671Z",
+    "updatedAt": "2026-12-21T22:01:53.875Z",
     "seasons": [
       {
         "id": "season-1-1797890214383",
         "seasonNumber": 1,
         "title": "الموسم الأول",
-        "episodesCount": 2,
+        "episodesCount": 1,
         "episodes": [
-          {
-            "id": "ep-1-1797890214383",
-            "episodeNumber": 1,
-            "title": "الحلقة 1",
-            "duration": "45 دقيقة",
-            "servers": [
-              {
-                "id": "srv-1797890214383",
-                "name": "سيرفر VIP السريع",
-                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-                "quality": "1080p FHD",
-                "isWorking": true,
-                "type": "direct"
-              }
-            ],
-            "downloads": []
-          },
           {
             "id": "ep-1797890409671",
             "episodeNumber": 2,
@@ -57,9 +40,9 @@
             "duration": "45 دقيقة",
             "servers": [
               {
-                "id": "srv-1797890409671",
-                "name": "سيرفر VIP 1",
-                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "id": "srv-1797890417436",
+                "name": "سيرفر سريع",
+                "url": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/yeralt%C4%B125.m3u8",
                 "quality": "1080p FHD",
                 "isWorking": true,
                 "type": "direct"
