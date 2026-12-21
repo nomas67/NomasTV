@@ -1,5 +1,60 @@
 [
   {
+    "id": "series-1797890214383",
+    "title": "تحت الارض",
+    "englishTitle": "",
+    "synopsis": "بعد أن أخذ ثأر عائلته بيده، يدخل شاب السجن ليجد نفسه غارقاً في عالم الجريمة المنظمة، محاطاً بأخطر العصابات في تركيا. ثلاث سنوات تمر خلف القضبان، ليخرج بعدها ويكتشف أن الحرية الحقيقية ليست في الخروج من السجن، بل في مواجهة حبه المستحيل: المرأة التي لم تغادر قلبه يوماً باتت الآن في أحضان أقرب شخص له. في \"تحت الأرض\"، يتشابك الحب والخيانة والولاء في قصة تكشف كيف يضع القدر الإنسان أمام أصعب الاختبارات، وكيف ينبض القلب بالأمل حتى في أحلك الأماكن",
+    "category": "turkish",
+    "genres": [
+      "دراما",
+      "إثارة",
+      "أكشن",
+      "غموض",
+      "جريمة"
+    ],
+    "releaseYear": 2026,
+    "status": "ongoing",
+    "quality": "1080p FHD",
+    "ageRating": "16+",
+    "posterUrl": "https://krmizi.onl/wp-content/uploads/2025/12/Yeralti-genis-1.jpg",
+    "bannerUrl": "/src/assets/images/poster_historical_drama_1797885982623.jpg",
+    "trailerUrl": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/yeralt%C4%B125.m3u8",
+    "rating": 8.5,
+    "country": "مصر",
+    "language": "العربية",
+    "director": "",
+    "cast": [],
+    "createdAt": "2026-12-21T21:56:54.383Z",
+    "updatedAt": "2026-12-21T21:56:54.383Z",
+    "seasons": [
+      {
+        "id": "season-1-1797890214383",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodesCount": 1,
+        "episodes": [
+          {
+            "id": "ep-1-1797890214383",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "45 دقيقة",
+            "servers": [
+              {
+                "id": "srv-1797890214383",
+                "name": "سيرفر VIP السريع",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "quality": "1080p FHD",
+                "isWorking": true,
+                "type": "direct"
+              }
+            ],
+            "downloads": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "series-1797889005024",
     "title": "أيام مشمسة",
     "englishTitle": "",
