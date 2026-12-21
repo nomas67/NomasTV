@@ -1,0 +1,469 @@
+[
+  {
+    "id": "series-1797887045708",
+    "title": "هذا البحر سيفيض",
+    "englishTitle": "",
+    "synopsis": "في أعماق البحر الأسود وبين جباله الشامخة، تدور أحداث درامية مشحونة بالصراع بين عائلتين متعاديتين تتوارثان الحقد والثأر عبر الأجيال. تجمع بين الشخصيتين الرئيسيتين علاقة معقدة من الحب العاصف الممزوج بالكراهية الموروثة، حيث تبرز المعضلات العاطفية العميقة للشخصيات الواقعة في خضم الصراعات العائلية. وسط الطبيعة القاسية والأجواء العاصفة، تتشابك ثلاثة محاور رئيسية: الحب المستحيل، الكراهية العميقة، ومحاولات البقاء والصمود. تأخذ الأحداث المتفرج في رحلة عاطفية مكثفة تختبر حدود المشاعر الإنسانية بين قسوة الجبال وهيجان الأمواج",
+    "category": "turkish",
+    "genres": [
+      "دراما",
+      "عائلي"
+    ],
+    "releaseYear": 2026,
+    "status": "ongoing",
+    "quality": "1080p FHD",
+    "ageRating": "16+",
+    "posterUrl": "https://krmizi.onl/wp-content/uploads/2025/11/Deniz-S02-uzun.jpg",
+    "bannerUrl": "/src/assets/images/poster_historical_drama_1797885982623.jpg",
+    "trailerUrl": "",
+    "rating": 8.5,
+    "country": "تركيا",
+    "language": "التركية",
+    "director": "",
+    "cast": [],
+    "createdAt": "2026-12-21T21:04:05.708Z",
+    "updatedAt": "2026-12-21T21:04:05.709Z",
+    "seasons": [
+      {
+        "id": "season-1-1797887045709",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodesCount": 1,
+        "episodes": [
+          {
+            "id": "ep-1-1797887045709",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "45 دقيقة",
+            "servers": [
+              {
+                "id": "srv-1797887045709",
+                "name": "سيرفر VIP السريع",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "quality": "1080p FHD",
+                "isWorking": true,
+                "type": "direct"
+              }
+            ],
+            "downloads": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "series-1",
+    "title": "الحشاشين",
+    "englishTitle": "The Assassins",
+    "synopsis": "تدور الأحداث في القرن الحادي عشر حول جماعة الحشاشين وقائدهم حسن الصباح الذي أسس فرقة اغتيالات أثارت الرعب في الشرق والغرب انطلاقاً من قلعة ألموت الحصينة.",
+    "category": "arabic",
+    "genres": [
+      "تاريخي",
+      "دراما",
+      "إثارة",
+      "حرب"
+    ],
+    "releaseYear": 2024,
+    "status": "completed",
+    "quality": "4K UHD",
+    "ageRating": "16+",
+    "posterUrl": "/src/assets/images/poster_historical_drama_1797885982623.jpg",
+    "bannerUrl": "/src/assets/images/poster_historical_drama_1797885982623.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": 9.3,
+    "country": "مصر",
+    "language": "العربية الفصحى",
+    "director": "بيتر ميمي",
+    "cast": [
+      "كريم عبد العزيز",
+      "فتحي عبد الوهاب",
+      "ميرنا نور الدين",
+      "أحمد عيد",
+      "نيقولا معوض"
+    ],
+    "createdAt": "2024-03-10T12:00:00.000Z",
+    "updatedAt": "2024-04-12T18:30:00.000Z",
+    "featured": true,
+    "seasons": [
+      {
+        "id": "s1-season-1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول (العهد ومفتاح الجنة)",
+        "episodesCount": 30,
+        "episodes": [
+          {
+            "id": "ep-1-1",
+            "episodeNumber": 1,
+            "title": "الحلقة الأولى: العهد القديم وظهور الصباح",
+            "duration": "45 دقيقة",
+            "airDate": "2024-03-11",
+            "synopsis": "بداية رحلة حسن الصباح، والاتفاق التاريخي بين الأصدقاء الثلاثة في نيسابور.",
+            "servers": [
+              {
+                "id": "srv-1",
+                "name": "سيرفر VIP الأساسي (سريع جداً)",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "quality": "1080p FHD",
+                "isWorking": true,
+                "type": "direct",
+                "notes": "يدعم المشاهدة بدون إعلانات وبأعلى دقة"
+              },
+              {
+                "id": "srv-2",
+                "name": "سيرفر احتياطي - Fembed",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+                "quality": "720p HD",
+                "isWorking": true,
+                "type": "direct",
+                "notes": "سيرفر خفيف ملائم للاتصالات المتوسطة"
+              },
+              {
+                "id": "srv-3",
+                "name": "سيرفر VidCloud السحابي",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+                "quality": "1080p FHD",
+                "isWorking": true,
+                "type": "direct"
+              }
+            ],
+            "downloads": [
+              {
+                "id": "dl-1",
+                "quality": "1080p FHD",
+                "host": "Google Drive",
+                "size": "1.2 GB",
+                "url": "https://drive.google.com/sample-download-1080p"
+              },
+              {
+                "id": "dl-2",
+                "quality": "720p HD",
+                "host": "Mega.nz",
+                "size": "650 MB",
+                "url": "https://mega.nz/sample-download-720p"
+              },
+              {
+                "id": "dl-3",
+                "quality": "480p SD",
+                "host": "Mediafire",
+                "size": "320 MB",
+                "url": "https://mediafire.com/sample-download-480p"
+              }
+            ]
+          },
+          {
+            "id": "ep-1-2",
+            "episodeNumber": 2,
+            "title": "الحلقة الثانية: حصن ألموت المنيع",
+            "duration": "48 دقيقة",
+            "airDate": "2024-03-12",
+            "synopsis": "التخطيط للسيطرة على قلعة ألموت وتجنيد الأتباع والمؤمنين بالدعوة.",
+            "servers": [
+              {
+                "id": "srv-4",
+                "name": "سيرفر VIP الأساسي",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+                "quality": "1080p FHD",
+                "isWorking": true,
+                "type": "direct"
+              },
+              {
+                "id": "srv-5",
+                "name": "سيرفر DoodStream البديل",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+                "quality": "720p HD",
+                "isWorking": true,
+                "type": "direct"
+              }
+            ],
+            "downloads": [
+              {
+                "id": "dl-4",
+                "quality": "1080p FHD",
+                "host": "Google Drive",
+                "size": "1.15 GB",
+                "url": "https://drive.google.com/sample-ep2-1080p"
+              },
+              {
+                "id": "dl-5",
+                "quality": "720p HD",
+                "host": "Mega.nz",
+                "size": "610 MB",
+                "url": "https://mega.nz/sample-ep2-720p"
+              }
+            ]
+          },
+          {
+            "id": "ep-1-3",
+            "episodeNumber": 3,
+            "title": "الحلقة الثالثة: أول اغتيال في الظلال",
+            "duration": "44 دقيقة",
+            "airDate": "2024-03-13",
+            "synopsis": "تنفيذ أول عملية اغتيال سياسية تهز أركان الدولة السلجوقية.",
+            "servers": [
+              {
+                "id": "srv-6",
+                "name": "سيرفر VIP الأساسي",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "quality": "1080p FHD",
+                "isWorking": true,
+                "type": "direct"
+              }
+            ],
+            "downloads": [
+              {
+                "id": "dl-6",
+                "quality": "1080p FHD",
+                "host": "Google Drive",
+                "size": "1.08 GB",
+                "url": "https://drive.google.com/sample-ep3-1080p"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "series-2",
+    "title": "مطر الليل",
+    "englishTitle": "The Night Rain",
+    "synopsis": "محقق شرطة مخضرم يواجه سلسلة من الجرائم الغامضة التي تقع فقط في الليالي الممطرة في العاصمة، ليجد نفسه متورطاً في شبكة فساد تمتد لأعلى المناصب.",
+    "category": "foreign",
+    "genres": [
+      "جريمة",
+      "غموض",
+      "إثارة",
+      "دراما"
+    ],
+    "releaseYear": 2025,
+    "status": "ongoing",
+    "quality": "4K UHD",
+    "ageRating": "18+",
+    "posterUrl": "/src/assets/images/poster_crime_thriller_1797885984539.jpg",
+    "bannerUrl": "/src/assets/images/poster_crime_thriller_1797885984539.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": 8.9,
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية (مترجم)",
+    "director": "ريان جونسون",
+    "cast": [
+      "ديفيد هاربر",
+      "أليسيا فيكاندر",
+      "شيا ويغهام"
+    ],
+    "createdAt": "2025-01-05T09:00:00.000Z",
+    "updatedAt": "2025-02-18T14:20:00.000Z",
+    "featured": true,
+    "seasons": [
+      {
+        "id": "s2-season-1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول (التحقيق البارد)",
+        "episodesCount": 8,
+        "episodes": [
+          {
+            "id": "ep-2-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1: قطرات من دم",
+            "duration": "52 دقيقة",
+            "airDate": "2025-01-10",
+            "synopsis": "اكتشاف جثة في الميناء القديم تثير الشكوك حول عودة سفاح قديم اختفى قبل عشر سنوات.",
+            "servers": [
+              {
+                "id": "srv-2-1",
+                "name": "سيرفر 4K السريع",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "quality": "4K UHD",
+                "isWorking": true,
+                "type": "direct"
+              },
+              {
+                "id": "srv-2-2",
+                "name": "سيرفر FHD المترجم",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+                "quality": "1080p FHD",
+                "isWorking": true,
+                "type": "direct"
+              }
+            ],
+            "downloads": [
+              {
+                "id": "dl-2-1",
+                "quality": "1080p FHD",
+                "host": "Google Drive",
+                "size": "1.45 GB",
+                "url": "https://drive.google.com/sample-dl-ep1"
+              }
+            ]
+          },
+          {
+            "id": "ep-2-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2: ظل المشتبه به",
+            "duration": "50 دقيقة",
+            "airDate": "2025-01-17",
+            "synopsis": "تتبع خيوط الاتصال الهاتفي الأخير ومطاردة في شوارع المدينة المظلمة.",
+            "servers": [
+              {
+                "id": "srv-2-3",
+                "name": "سيرفر FHD الأساسي",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "quality": "1080p FHD",
+                "isWorking": true,
+                "type": "direct"
+              }
+            ],
+            "downloads": [
+              {
+                "id": "dl-2-2",
+                "quality": "1080p FHD",
+                "host": "Mega.nz",
+                "size": "1.38 GB",
+                "url": "https://mega.nz/sample-dl-ep2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "series-3",
+    "title": "صراع السهوب",
+    "englishTitle": "The Last Steppe",
+    "synopsis": "ملحمة تاريخية مشوقة عن قبائل السهوب القديمة وصراع الإخوة على العرش وحماية الأراضي من أطماع الغزاة في شتاء قاس لا يرحم.",
+    "category": "turkish",
+    "genres": [
+      "تاريخي",
+      "أكشن",
+      "حرب",
+      "دراما"
+    ],
+    "releaseYear": 2024,
+    "status": "ongoing",
+    "quality": "1080p FHD",
+    "ageRating": "16+",
+    "posterUrl": "/src/assets/images/poster_action_ottoman_1797885984273.jpg",
+    "bannerUrl": "/src/assets/images/poster_action_ottoman_1797885984273.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": 8.7,
+    "country": "تركيا",
+    "language": "التركية (مترجم ومدبلج)",
+    "director": "ميتين غوناي",
+    "cast": [
+      "كينان أونيل",
+      "آيسلينغ غراي",
+      "جيم يلماز",
+      "خالد بن رحمن"
+    ],
+    "createdAt": "2024-09-01T10:00:00.000Z",
+    "updatedAt": "2024-11-20T16:00:00.000Z",
+    "featured": false,
+    "seasons": [
+      {
+        "id": "s3-season-1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول (صحوة السيف)",
+        "episodesCount": 24,
+        "episodes": [
+          {
+            "id": "ep-3-1",
+            "episodeNumber": 1,
+            "title": "الحلقة الأولى: نداء الراية",
+            "duration": "110 دقيقة",
+            "airDate": "2024-09-15",
+            "synopsis": "اجتماع شيوخ القبائل وتعيين القائد الجديد لمواجهة الخطر المحدق بالسهوب.",
+            "servers": [
+              {
+                "id": "srv-3-1",
+                "name": "سيرفر البث التركي المباشر",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "quality": "1080p FHD",
+                "isWorking": true,
+                "type": "direct"
+              }
+            ],
+            "downloads": [
+              {
+                "id": "dl-3-1",
+                "quality": "1080p FHD",
+                "host": "Direct Server",
+                "size": "2.1 GB",
+                "url": "https://cdn.example.com/steppe-ep1-1080p.mp4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "series-4",
+    "title": "الثقب الغامض",
+    "englishTitle": "The Rift",
+    "synopsis": "في بلدة ريفية هادئة محاطة بالغابات، يكتشف مجموعة من المراهقين بوابة بعدية متوهجة تنقلهم إلى واقع مواز مليء بالأسرار والكيانات غير المفسرة.",
+    "category": "foreign",
+    "genres": [
+      "خيال علمي",
+      "غموض",
+      "مغامرة",
+      "إثارة"
+    ],
+    "releaseYear": 2024,
+    "status": "completed",
+    "quality": "4K UHD",
+    "ageRating": "13+",
+    "posterUrl": "/src/assets/images/poster_scifi_mystery_1797885984923.jpg",
+    "bannerUrl": "/src/assets/images/poster_scifi_mystery_1797885984923.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "rating": 9,
+    "country": "الولايات المتحدة",
+    "language": "الإنجليزية (مترجم للعربية)",
+    "director": "الأخوان روسو",
+    "cast": [
+      "سارة كونور",
+      "ليام هيمسورث",
+      "إليزا ريد"
+    ],
+    "createdAt": "2024-10-15T08:00:00.000Z",
+    "updatedAt": "2024-12-01T21:00:00.000Z",
+    "featured": true,
+    "seasons": [
+      {
+        "id": "s4-season-1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول (الجانب الآخر)",
+        "episodesCount": 8,
+        "episodes": [
+          {
+            "id": "ep-4-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1: إشارات في الغابة",
+            "duration": "46 دقيقة",
+            "airDate": "2024-10-31",
+            "synopsis": "انقطاع التيار الكهربائي المفاجئ وظهور وميض أرجواني في أعماق الغابة الكثيفة.",
+            "servers": [
+              {
+                "id": "srv-4-1",
+                "name": "سيرفر 4K Dolby",
+                "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                "quality": "4K UHD",
+                "isWorking": true,
+                "type": "direct"
+              }
+            ],
+            "downloads": [
+              {
+                "id": "dl-4-1",
+                "quality": "1080p FHD",
+                "host": "Google Drive",
+                "size": "1.3 GB",
+                "url": "https://drive.google.com/sample-dl-rift-1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
