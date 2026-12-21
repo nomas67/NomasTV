@@ -3,13 +3,13 @@
     "id": "series-1797891016802",
     "title": "حلم اشرف",
     "posterUrl": "https://i.top4top.io/p_378947jsu1.png",
-    "episodes": []
-  },
-  {
-    "id": "series-1797890917689",
-    "title": "حلم اشرف",
-    "posterUrl": "",
-    "episodes": []
+    "episodes": [
+      {
+        "episodeNumber": 1,
+        "videoUrl": "https://stream.mux.com/yEp5sQIf00KUWIgY1H01nLaY00M2482X5TubIfPsvNS6c8.m3u8",
+        "subtitleUrl": ""
+      }
+    ]
   },
   {
     "id": "series-1797890214383",
