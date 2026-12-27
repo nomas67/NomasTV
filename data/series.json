@@ -25,6 +25,11 @@
         "episodeNumber": 2,
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
         "subtitleUrl": ""
+      },
+      {
+        "episodeNumber": 3,
+        "videoUrl": "https://trkarb-vip1-lil.artrk.online/hls2/01/00001/1edov4pm9pzu_h/index-v1-a1.m3u8?t=Cyq2yzdMq1hGII-sHLfldc5ABrN9OvKkiCvaKCt68nw&s=1798406683&e=43200&v=66381770&i=0.0&sp=0",
+        "subtitleUrl": ""
       }
     ]
   },
