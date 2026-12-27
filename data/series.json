@@ -31,7 +31,7 @@
   {
     "id": "series-1797889005024",
     "title": "أيام مشمسة",
-    "posterUrl": "",
+    "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/12/Gunesli-Gunler-uzun.jpg",
     "episodes": [
       {
         "episodeNumber": 1,
@@ -43,11 +43,16 @@
   {
     "id": "series-1797887045708",
     "title": "هذا البحر سيفيض",
-    "posterUrl": "",
+    "posterUrl": "https://krmizi.onl/wp-content/uploads/2025/11/Deniz-S02-uzun.jpg",
     "episodes": [
       {
         "episodeNumber": 1,
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "subtitleUrl": ""
+      },
+      {
+        "episodeNumber": 2,
+        "videoUrl": "https://arabhd.onl/embed-lx7zw7jmc72s.html",
         "subtitleUrl": ""
       }
     ]
