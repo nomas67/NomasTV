@@ -3,7 +3,14 @@
     "id": "series-1798422651362",
     "title": "في السابعة عشر",
     "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/05/Daha-17-uzun-v2.jpg",
-    "episodes": []
+    "episodes": [
+      {
+        "episodeNumber": 31,
+        "videoUrl": "https://raw.githubusercontent.com/nomas67/my-hls-video/refs/heads/main/1000.m3u8",
+        "audioUrl": "",
+        "subtitleUrl": ""
+      }
+    ]
   },
   {
     "id": "series-1798422566499",
