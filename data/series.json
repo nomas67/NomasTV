@@ -1,18 +1,5 @@
 [
   {
-    "id": "series-1798669468792",
-    "title": "تجربة",
-    "posterUrl": "https://krmizi.onl/wp-content/uploads/2025/11/Deniz-S02-uzun.jpg",
-    "episodes": [
-      {
-        "episodeNumber": 1,
-        "videoUrl": "https://filehost.net/e/PBJb2hoVSAnh?ctx=watch&rh=internal",
-        "audioUrl": "",
-        "subtitleUrl": ""
-      }
-    ]
-  },
-  {
     "id": "series-1798422651362",
     "title": "في السابعة عشر",
     "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/05/Daha-17-uzun-v2.jpg",
@@ -37,12 +24,6 @@
         "subtitleUrl": ""
       }
     ]
-  },
-  {
-    "id": "series-1797890214383",
-    "title": "تحت الارض",
-    "posterUrl": "https://krmizi.onl/wp-content/uploads/2025/12/Yeralti-genis-1.jpg",
-    "episodes": []
   },
   {
     "id": "series-1797889005024",
