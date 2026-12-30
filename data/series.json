@@ -31,26 +31,14 @@
     "posterUrl": "https://krmizi.onl/wp-content/uploads/2025/12/Yeralti-genis-1.jpg",
     "episodes": [
       {
-        "episodeNumber": 2,
-        "videoUrl": "https://github.com/nomas67/my-hls-video/raw/refs/heads/main/yeralt%C4%B125.m3u8",
-        "audioUrl": "",
-        "subtitleUrl": ""
-      },
-      {
-        "episodeNumber": 2,
-        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-        "audioUrl": "",
-        "subtitleUrl": ""
-      },
-      {
-        "episodeNumber": 3,
-        "videoUrl": "https://trkarb-vip1-lil.artrk.online/hls2/01/00001/1edov4pm9pzu_h/index-v1-a1.m3u8?t=Cyq2yzdMq1hGII-sHLfldc5ABrN9OvKkiCvaKCt68nw&s=1798406683&e=43200&v=66381770&i=0.0&sp=0",
-        "audioUrl": "",
-        "subtitleUrl": ""
-      },
-      {
         "episodeNumber": 28,
         "videoUrl": "https://stream.mux.com/5YMUuF402Itl015M00sG6l4dfoLFAmjT5obuxrYMONlEqA.m3u8",
+        "audioUrl": "",
+        "subtitleUrl": ""
+      },
+      {
+        "episodeNumber": 29,
+        "videoUrl": "https://filehost.net/v/PBJb2hoVSAnh]27.mp4",
         "audioUrl": "",
         "subtitleUrl": ""
       }
