@@ -3,7 +3,14 @@
     "id": "series-1798676937722",
     "title": "المتدرب 2",
     "posterUrl": "https://cms-tabii-public-image.tabii.com/int/webp/w600/q84/71003_0-0-2557-3840.jpeg",
-    "episodes": []
+    "episodes": [
+      {
+        "episodeNumber": 1,
+        "videoUrl": "https://video.gumlet.io/6b359e6f7f988a96b79778b1/6b359f0d0cf2c1e8cb8ff0c1/main.m3u8",
+        "audioUrl": "",
+        "subtitleUrl": ""
+      }
+    ]
   },
   {
     "id": "series-1798670016040",
