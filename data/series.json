@@ -1,5 +1,18 @@
 [
   {
+    "id": "series-1798816313282",
+    "title": "أيام مشمسة",
+    "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/12/Gunesli-Gunler-uzun.jpg",
+    "episodes": [
+      {
+        "episodeNumber": 3,
+        "videoUrl": "https://s10.redwooddigitalpartners.sbs/v2i74edmdn7wf5/l57aujdq/play/5f5dl/master.txt",
+        "audioUrl": "",
+        "subtitles": []
+      }
+    ]
+  },
+  {
     "id": "series-1798816198178",
     "title": "صيف جاف",
     "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/11/Susuz-Yaz-Uzun.jpg",
@@ -20,19 +33,6 @@
       {
         "episodeNumber": 14,
         "videoUrl": "https://s9.brightwaterpartners.sbs/v2i74edmdn7wf5/l57aujdq/play/94cqu/master.txt",
-        "audioUrl": "",
-        "subtitles": []
-      }
-    ]
-  },
-  {
-    "id": "series-1797889005024",
-    "title": "أيام مشمسة",
-    "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/12/Gunesli-Gunler-uzun.jpg",
-    "episodes": [
-      {
-        "episodeNumber": 1,
-        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
         "audioUrl": "",
         "subtitles": []
       }
