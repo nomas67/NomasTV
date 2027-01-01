@@ -3,7 +3,14 @@
     "id": "series-1798816198178",
     "title": "صيف جاف",
     "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/11/Susuz-Yaz-Uzun.jpg",
-    "episodes": []
+    "episodes": [
+      {
+        "episodeNumber": 5,
+        "videoUrl": "https://s9.stellarcrestconsulting.shop/v2i74edmdn7wf5/6u64or5h/play/9pubz/master.txt",
+        "audioUrl": "",
+        "subtitles": []
+      }
+    ]
   },
   {
     "id": "series-1798815969353",
@@ -19,81 +26,6 @@
     ]
   },
   {
-    "id": "series-1798676937722",
-    "title": "المتدرب",
-    "posterUrl": "https://cms-tabii-public-image.tabii.com/int/webp/w600/q84/71003_0-0-2557-3840.jpeg",
-    "episodes": [
-      {
-        "episodeNumber": 1,
-        "videoUrl": "https://s10.crystalwaveenterprise.store/fpir5a6cxuvgyq/6u64or5h/play/kobn4/master.txt",
-        "audioUrl": "",
-        "subtitles": []
-      },
-      {
-        "episodeNumber": 2,
-        "videoUrl": "https://s9.goldenbridgeanalytics.space/rrb6b2zvwb7bv7/6u64or5h/play/sfiuc/master.txt",
-        "audioUrl": "",
-        "subtitles": [
-          {
-            "lang": "العربية",
-            "url": "https://raw.githubusercontent.com/nomas67/Te-kilat/refs/heads/main/%C3%87%C4%B1rak%201.%20Sezon%201.%20B%C3%B6l%C3%BCm%20_%20Set%20Film%20izle-ar.srt"
-          },
-          {
-            "lang": "English",
-            "url": "https://raw.githubusercontent.com/nomas67/Te-kilat/refs/heads/main/%C3%87%C4%B1rak%201.%20Sezon%201.%20B%C3%B6l%C3%BCm%20_%20Set%20Film%20izle-en.srt"
-          },
-          {
-            "lang": "Español",
-            "url": "https://raw.githubusercontent.com/nomas67/Te-kilat/refs/heads/main/%C3%87%C4%B1rak%201.%20Sezon%201.%20B%C3%B6l%C3%BCm%20_%20Set%20Film%20izle-es.srt"
-          },
-          {
-            "lang": "Français",
-            "url": "https://raw.githubusercontent.com/nomas67/Te-kilat/refs/heads/main/%C3%87%C4%B1rak%201.%20Sezon%201.%20B%C3%B6l%C3%BCm%20_%20Set%20Film%20izle-fr.srt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "series-1798670016040",
-    "title": "تحت الارض",
-    "posterUrl": "https://krmizi.onl/wp-content/uploads/2025/12/Yeralti-genis-1.jpg",
-    "episodes": [
-      {
-        "episodeNumber": 29,
-        "videoUrl": "https://raw.githubusercontent.com/nomas67/my-hls-video/refs/heads/main/taht29.m3u8",
-        "audioUrl": "",
-        "subtitles": []
-      }
-    ]
-  },
-  {
-    "id": "series-1798422651362",
-    "title": "في السابعة عشر",
-    "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/05/Daha-17-uzun-v2.jpg",
-    "episodes": [
-      {
-        "episodeNumber": 1,
-        "videoUrl": "https://filehost.net/e/PBJb2hoVSAnh?ctx=watch&rh=internal",
-        "audioUrl": "",
-        "subtitles": []
-      }
-    ]
-  },
-  {
-    "id": "series-1798422566499",
-    "title": "المعلم أومور",
-    "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/08/Omur-Usta-uzun.jpg",
-    "episodes": [
-      {
-        "episodeNumber": 14,
-        "videoUrl": "https://raw.githubusercontent.com/nomas67/my-hls-video/refs/heads/main/1000.m3u8",
-        "audioUrl": "",
-        "subtitles": []
-      }
-    ]
-  },
-  {
     "id": "series-1797889005024",
     "title": "أيام مشمسة",
     "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/12/Gunesli-Gunler-uzun.jpg",
@@ -101,25 +33,6 @@
       {
         "episodeNumber": 1,
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-        "audioUrl": "",
-        "subtitles": []
-      }
-    ]
-  },
-  {
-    "id": "series-1797887045708",
-    "title": "هذا البحر سيفيض",
-    "posterUrl": "https://krmizi.onl/wp-content/uploads/2025/11/Deniz-S02-uzun.jpg",
-    "episodes": [
-      {
-        "episodeNumber": 1,
-        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-        "audioUrl": "",
-        "subtitles": []
-      },
-      {
-        "episodeNumber": 2,
-        "videoUrl": "https://arabhd.onl/embed-lx7zw7jmc72s.html",
         "audioUrl": "",
         "subtitles": []
       }
