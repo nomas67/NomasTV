@@ -1,9 +1,22 @@
 [
   {
+    "id": "series-1798816198178",
+    "title": "صيف جاف",
+    "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/11/Susuz-Yaz-Uzun.jpg",
+    "episodes": []
+  },
+  {
     "id": "series-1798815969353",
     "title": "نصف الأم",
     "posterUrl": "https://krmizi.onl/wp-content/uploads/2026/09/Anne-Yarisi-uzun.jpg",
-    "episodes": []
+    "episodes": [
+      {
+        "episodeNumber": 14,
+        "videoUrl": "https://s9.brightwaterpartners.sbs/v2i74edmdn7wf5/l57aujdq/play/94cqu/master.txt",
+        "audioUrl": "",
+        "subtitles": []
+      }
+    ]
   },
   {
     "id": "series-1798676937722",
